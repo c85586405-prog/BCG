@@ -1,0 +1,6 @@
+{
+  "name": "Best Chashma Ghar",
+  "description": "Premium single-page website for Best Chashma Ghar, a trusted optical eyewear store in Mathura, Uttar Pradesh featuring quality frames, precision lenses, and personalized service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
